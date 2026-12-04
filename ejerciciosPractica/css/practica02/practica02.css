@@ -1,0 +1,48 @@
+.fondo_azul {
+    background-color: blue;
+    color: white;
+}
+
+.fondo_rojo {
+    background-color: red;
+    color: white;
+}
+
+.texto_transparencia {
+    opacity: 0.5;
+}
+
+.texto_tamano {
+    font-size: 20px;
+    font-family: "Times New Roman", serif;
+}
+
+.texto_negrita {
+    font-weight: bold;
+}
+
+.texto_centrado {
+    text-align: center;
+}
+
+.lista_cursiva {
+    font-style: italic;
+}
+
+.lista_sombra_roja {
+    text-shadow: 2px 2px 4px rgba(255, 0, 0, 0.5);
+}
+
+.lista_sombra_azul {
+    text-shadow: 2px 2px 4px rgba(0, 0, 255, 0.5);
+}
+
+.enlace {
+    color: blue;
+    text-decoration: none;
+}
+
+.enlace:hover {
+    color: rgb(58, 175, 214);
+    text-decoration: underline;
+}

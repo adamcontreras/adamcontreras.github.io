@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2977ec96-dedc-4420-b723-7103f8bd8f38" name="Changes" comment="" />
+    <list default="true" id="2977ec96-dedc-4420-b723-7103f8bd8f38" name="Changes" comment="mucho" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,12 +13,72 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="CSS File" />
         <option value="HTML File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000044" />
+      <entry key="S2" value="1.0005653953998168" />
+      <entry key="S5" value="1.1102138805302706" />
+      <entry key="S10" value="1.6579629323827958" />
+      <entry key="S30" value="3.1921895762949912" />
+      <entry key="S60" value="4.095948600701124" />
+      <entry key="M2" value="5.56917030240743" />
+      <entry key="M5" value="15.624165327904263" />
+      <entry key="M10" value="41.78762226955136" />
+      <entry key="M15" value="63.0797881846086" />
+      <entry key="M30" value="98.27992550299813" />
+      <entry key="H1" value="123.8767482591885" />
+      <entry key="H2" value="139.36880270077643" />
+      <entry key="H4" value="147.8989451763754" />
+      <entry key="D1" value="155.4418760912388" />
+      <entry key="W1" value="156.77637785813124" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.6003924927547993E-276" />
+      <entry key="S2" value="1.3774868508325544E-69" />
+      <entry key="S5" value="2.85526163053876E-28" />
+      <entry key="S10" value="1.6982054810738978E-14" />
+      <entry key="S30" value="3.0056768543420868E-5" />
+      <entry key="S60" value="0.007219409475262186" />
+      <entry key="M2" value="0.12466918987793894" />
+      <entry key="M5" value="0.806487591248381" />
+      <entry key="M10" value="1.6663127209744104" />
+      <entry key="M15" value="2.182701648748833" />
+      <entry key="M30" value="2.91813236740021" />
+      <entry key="H1" value="3.4048864496336373" />
+      <entry key="H2" value="3.6871959244974275" />
+      <entry key="H4" value="3.839546997721216" />
+      <entry key="D1" value="3.972673533532611" />
+      <entry key="W1" value="3.9960816174471896" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9526379980439373" />
+      <entry key="MS500" value="0.9903428719330271" />
+      <entry key="S2" value="0.9980490406996271" />
+      <entry key="S5" value="1.1010065850573687" />
+      <entry key="S10" value="1.6316716581811166" />
+      <entry key="S30" value="3.1623708823179246" />
+      <entry key="S60" value="4.081363458012686" />
+      <entry key="M2" value="5.6749982999758535" />
+      <entry key="M5" value="16.408531122089062" />
+      <entry key="M10" value="43.430203969043276" />
+      <entry key="M15" value="65.24038769106727" />
+      <entry key="M30" value="101.18194129677268" />
+      <entry key="H1" value="127.27174995454193" />
+      <entry key="H2" value="143.05050424882083" />
+      <entry key="H4" value="151.7355930119694" />
+      <entry key="D1" value="159.4140440280741" />
+      <entry key="W1" value="160.77238668115038" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
@@ -29,37 +89,40 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "JavaScript Debug.ej5.html.executor": "Run",
-    "JavaScript Debug.ejercicio1.html.executor": "Run",
-    "JavaScript Debug.index.html.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Notification.DisplayName-DoNotAsk-WindowsDefender": "Microsoft Defender may affect IDE",
-    "Notification.DoNotAsk-WindowsDefender": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "last_opened_file_path": "C:/Users/adam.contreras/Desktop/Lenguaje de marcas/adamcontreras.github.io/boletin1",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.ej5.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.ejercicio1.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.estilo4_1.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.practica02.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/adam.contreras/Desktop/Lenguaje de marcas/adamcontreras.github.io/boletin1&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\adam.contreras\Desktop\Lenguaje de marcas\adamcontreras.github.io\boletin1" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="JavaScript Debug.ej5.html">
     <configuration name="ej5.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/adamcontreras.github.io/ej5.html" useBuiltInWebServerPort="true">
       <method v="2" />
     </configuration>
@@ -68,15 +131,15 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JavaScript Debug.index.html" />
         <item itemvalue="JavaScript Debug.ej5.html" />
+        <item itemvalue="JavaScript Debug.index.html" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10315.144" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
       </set>
     </attachedChunks>
   </component>
@@ -89,6 +152,8 @@
       <updated>1793781508557</updated>
       <workItem from="1793781509561" duration="543000" />
       <workItem from="1793782243413" duration="1513000" />
+      <workItem from="1796200621043" duration="3297000" />
+      <workItem from="1796368815583" duration="296000" />
     </task>
     <servers />
   </component>
