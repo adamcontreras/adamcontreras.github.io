@@ -1,0 +1,33 @@
+.tabla {
+    width: 50%;
+    margin: 0 auto;
+    border: 2px solid black;
+    border-color: indigo;
+}
+
+.celda {
+    border: 2px solid black;
+    border-color: indigo;
+    padding: 10px;
+}
+
+.div-tabla {
+    display: table;
+    width: 50%;
+    margin: 0 auto;
+    border: 2px solid black;
+    border-spacing: 2px;
+    border-color: cyan;
+}
+
+.div-fila {
+    display: table-row;
+    border-color: cyan;
+}
+
+.div-celda {
+    display: table-cell;
+    border: 2px solid black;
+    border-color: cyan;
+    padding: 10px;
+}

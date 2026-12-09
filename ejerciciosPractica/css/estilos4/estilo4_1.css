@@ -29,10 +29,13 @@ p {
     height: 200px;
     border-radius: 15px;
     box-sizing: border-box;
+
 }
 
 .buscadores {
     background-color: #c5ce91;
+    background-image: url("../../../img/gato.png");
+    background-size: contain;
 }
 
 .redes {

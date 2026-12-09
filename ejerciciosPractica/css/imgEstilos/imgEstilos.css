@@ -1,0 +1,26 @@
+div{
+    width: 200px;
+   height: 200px;
+    background-size: 50px;
+    border-style: inset;
+    background-image: url("https://aperitivoslareal.com/wp-content/uploads/2019/12/17-Kiko-gigante-churruca-extra-1200x900.jpg");
+}
+
+.img1{
+    border-width: 30px ;
+    border-color: indigo ;
+    background-position: center ;
+    background-repeat: no-repeat;
+}
+.img2{
+    border-width: 25px ;
+    border-color: cyan ;
+    background-position: bottom ;
+    background-repeat: repeat-x;
+}
+.img3{
+    border-width: 10px ;
+    border-color: purple;
+    background-position: right  top ;
+    background-repeat: repeat-y;
+}
